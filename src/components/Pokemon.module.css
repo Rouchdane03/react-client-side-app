@@ -1,0 +1,13 @@
+.for-main-div{
+    text-align: center;
+    margin: 10px auto;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.for-main-div > div{
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+}

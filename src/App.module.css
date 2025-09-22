@@ -1,0 +1,36 @@
+.wrapper{
+    color: black;
+    font-family: sans-serif;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    flex-direction: column;
+    text-align: center;
+}
+
+
+.light-mode{
+    color: black;
+    background-color: white;
+}
+
+
+.dark-mode{
+    color: #e6f1ff;
+    background-color: #0a192f;
+}
+
+.for-h1{
+    color: white;
+    text-align: center;
+}
+
+/*
+.align{
+     display: grid;
+   grid-template-columns: 1fr 1fr ;
+   gap: 20px;
+    width: 500px;
+}*/
+
+
